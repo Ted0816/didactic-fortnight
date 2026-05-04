@@ -1,0 +1,410 @@
+/* ══════════════════════════════════════════════════════════════════
+   church_style.css  —  ChurchOS Premium Design System (JavaFX CSS)
+   Place this file alongside your Java source files, then load it:
+       scene.getStylesheets().add(
+           getClass().getResource("church_style.css").toExternalForm());
+   ══════════════════════════════════════════════════════════════════ */
+
+/* ── Base font via system font stack ────────────────────────────── */
+.root {
+    -fx-font-family: "Segoe UI", "Inter", "SF Pro Display", system;
+    -fx-font-size: 13.5px;
+    -fx-background-color: #F3F4F6;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   SIDEBAR
+   ══════════════════════════════════════════════════════════════════ */
+.sidebar {
+    -fx-background-color: #1E293B;
+    -fx-padding: 0;
+}
+
+.sidebar-brand {
+    -fx-padding: 18 16 14 16;
+    -fx-border-color: transparent transparent rgba(255,255,255,0.06) transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.brand-icon {
+    -fx-background-color: linear-gradient(to bottom right, #6366F1, #8B5CF6);
+    -fx-background-radius: 10;
+    -fx-min-width: 34;
+    -fx-min-height: 34;
+    -fx-max-width: 34;
+    -fx-max-height: 34;
+}
+
+.brand-name {
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #F1F5F9;
+}
+
+.brand-sub {
+    -fx-font-size: 10.5px;
+    -fx-text-fill: #64748B;
+}
+
+.sidebar-section-label {
+    -fx-font-size: 10px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #475569;
+    -fx-padding: 16 16 5 16;
+    -fx-letter-spacing: 0.9px;
+}
+
+/* Nav button base */
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #94A3B8;
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+    -fx-padding: 9 12;
+    -fx-background-radius: 8;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER-LEFT;
+}
+
+.nav-btn:hover {
+    -fx-background-color: #263348;
+    -fx-text-fill: #CBD5E1;
+}
+
+/* Active nav item */
+.nav-btn.nav-active {
+    -fx-background-color: #334155;
+    -fx-text-fill: #F1F5F9;
+    -fx-font-weight: 600;
+}
+
+/* User footer */
+.user-footer {
+    -fx-padding: 10 10 12 10;
+    -fx-border-color: rgba(255,255,255,0.06) transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+}
+
+.user-avatar {
+    -fx-background-color: linear-gradient(to bottom right, #6366F1, #EC4899);
+    -fx-background-radius: 99;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   CENTER AREA
+   ══════════════════════════════════════════════════════════════════ */
+.center-area {
+    -fx-background-color: #F3F4F6;
+}
+
+/* ── Top Header ─────────────────────────────────────────────────── */
+.top-header {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #E5E7EB transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 0 24;
+    -fx-min-height: 62;
+    -fx-max-height: 62;
+    -fx-effect: dropshadow(one-pass-box, rgba(0,0,0,0.04), 1, 0, 0, 1);
+}
+
+.header-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #111827;
+}
+
+.breadcrumb {
+    -fx-font-size: 12px;
+    -fx-text-fill: #6B7280;
+}
+
+/* Search bar */
+.search-bar {
+    -fx-background-color: #F3F4F6;
+    -fx-border-color: #E5E7EB;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 7 12;
+}
+
+.search-input {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-font-size: 13px;
+    -fx-text-fill: #111827;
+    -fx-prompt-text-fill: #9CA3AF;
+}
+
+.search-shortcut {
+    -fx-background-color: #E5E7EB;
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 10px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 4;
+    -fx-padding: 2 5;
+}
+
+/* Primary button */
+.btn-primary {
+    -fx-background-color: #6366F1;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 8;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(99,102,241,0.35), 8, 0, 0, 2);
+}
+
+.btn-primary:hover {
+    -fx-background-color: #4F46E5;
+    -fx-effect: dropshadow(three-pass-box, rgba(99,102,241,0.5), 12, 0, 0, 4);
+}
+
+/* Back button (on drill-down banner) */
+.btn-back {
+    -fx-background-color: rgba(255,255,255,0.15);
+    -fx-text-fill: white;
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 500;
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(255,255,255,0.30);
+    -fx-border-radius: 8;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+}
+
+.btn-back:hover {
+    -fx-background-color: rgba(255,255,255,0.25);
+}
+
+/* ── Scroll area ───────────────────────────────────────────────── */
+.content-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.content-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.content-pane {
+    -fx-background-color: transparent;
+    -fx-alignment: TOP-LEFT;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   MINISTRY GRID (View A)
+   ══════════════════════════════════════════════════════════════════ */
+.grid-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #6B7280;
+}
+
+.ministry-card {
+    /* gradient & radius set inline; hover handled in Java */
+}
+
+.card-badge {
+    -fx-background-color: rgba(255,255,255,0.18);
+    -fx-text-fill: rgba(255,255,255,0.9);
+    -fx-font-size: 11.5px;
+    -fx-font-weight: 500;
+    -fx-background-radius: 99;
+    -fx-padding: 3 10;
+}
+
+.card-name {
+    -fx-font-size: 20px;
+    -fx-font-weight: 700;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.35), 2, 0, 1, 1);
+    -fx-padding: 8 0 0 0;
+}
+
+.card-arrow {
+    -fx-font-size: 22px;
+    -fx-text-fill: rgba(255,255,255,0.45);
+    -fx-cursor: hand;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   DRILL-DOWN TABS (View B)
+   ══════════════════════════════════════════════════════════════════ */
+.drill-banner {
+    /* gradient set inline */
+}
+
+.tab-bar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #E5E7EB transparent;
+    -fx-border-width: 0 0 2 0;
+    -fx-padding: 4 0 0 0;
+    -fx-spacing: 0;
+}
+
+.tab-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+    -fx-padding: 10 18 10 18;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+}
+
+.tab-btn:hover {
+    -fx-text-fill: #111827;
+    -fx-background-color: #F9FAFB;
+}
+
+.tab-btn:selected,
+.tab-btn.tab-active {
+    -fx-text-fill: #6366F1;
+    -fx-font-weight: 600;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #6366F1 transparent;
+    -fx-border-width: 0 0 2.5 0;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   ROSTER TABLE (View B)
+   ══════════════════════════════════════════════════════════════════ */
+.roster-table {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-color: transparent;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.06), 8, 0, 0, 2);
+    -fx-padding: 0;
+}
+
+/* Remove outer focus ring */
+.roster-table:focused {
+    -fx-background-color: #FFFFFF;
+}
+
+/* Header row */
+.roster-table .column-header-background {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #E5E7EB transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.roster-table .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-size: 42px;
+}
+
+.roster-table .column-header .label {
+    -fx-font-size: 10.5px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #9CA3AF;
+    -fx-padding: 0 4;
+}
+
+/* Remove vertical grid lines */
+.roster-table .table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #F3F4F6 transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-cell-size: 52px;
+}
+
+.roster-table .table-row-cell:last-child {
+    -fx-border-color: transparent;
+}
+
+.roster-table .table-row-cell:odd {
+    -fx-background-color: white;
+}
+
+.roster-table .table-row-cell:hover {
+    -fx-background-color: #F8FAFF;
+}
+
+.roster-table .table-row-cell:selected {
+    -fx-background-color: #EEF2FF;
+}
+
+.roster-table .table-cell {
+    -fx-border-color: transparent;
+    -fx-padding: 0 16;
+    -fx-alignment: CENTER-LEFT;
+}
+
+/* Member name (bold + dark) */
+.member-name {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #111827;
+}
+
+/* Date cells (muted gray) */
+.date-cell {
+    -fx-font-size: 13px;
+    -fx-text-fill: #6B7280;
+}
+
+/* ── Action icon buttons ────────────────────────────────────────── */
+.action-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-radius: 6;
+    -fx-padding: 5 7;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-text-fill: #9CA3AF;
+}
+
+.action-btn:hover {
+    -fx-background-color: #F3F4F6;
+}
+
+.btn-edit:hover {
+    -fx-text-fill: #6366F1;
+    -fx-background-color: #EEF2FF;
+}
+
+.btn-transfer:hover {
+    -fx-text-fill: #10B981;
+    -fx-background-color: #ECFDF5;
+}
+
+.btn-delete:hover {
+    -fx-text-fill: #EF4444;
+    -fx-background-color: #FEF2F2;
+}
+
+/* ── Scrollbar styling ──────────────────────────────────────────── */
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #D1D5DB;
+    -fx-background-radius: 99;
+}
+
+.scroll-bar:vertical .track,
+.scroll-bar:vertical .track-background,
+.scroll-bar:vertical .increment-button,
+.scroll-bar:vertical .decrement-button,
+.scroll-bar:vertical .increment-arrow,
+.scroll-bar:vertical .decrement-arrow {
+    -fx-background-color: transparent;
+    -fx-pref-height: 0;
+    -fx-pref-width: 0;
+}
+
+/* ── Placeholder ────────────────────────────────────────────────── */
+.placeholder-text {
+    -fx-font-size: 13.5px;
+    -fx-text-fill: #9CA3AF;
+}
